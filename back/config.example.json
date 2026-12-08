@@ -1,0 +1,7 @@
+{
+  "mysql_dsn": "rei_app:YOUR_DB_PASSWORD@tcp(127.0.0.1:3306)/rei?charset=utf8mb4&parseTime=true&loc=Local",
+  "jwt_secret": "",
+  "embedding_api_key": "",
+  "deepseek_api_key": "",
+  "public_origin": ""
+}
